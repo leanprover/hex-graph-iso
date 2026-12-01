@@ -7,10 +7,10 @@
       "type": "git",
       "subDir": null,
       "scope": "",
-      "rev": "29ad1c6634e830d472c915198bf4178e050c4e4d",
+      "rev": "873c2e15cebf512926eb84a6e778a06ddb723cde",
       "name": "HexMatrix",
       "manifestFile": "lake-manifest.json",
-      "inputRev": "v0.10.0",
+      "inputRev": "v0.11.0",
       "inherited": false,
       "configFile": "lakefile.toml"
     },
@@ -22,7 +22,7 @@
       "rev": "f3ec4bd78149d07b4fd2372010563334f285b37e",
       "name": "HexBasic",
       "manifestFile": "lake-manifest.json",
-      "inputRev": "v0.10.0",
+      "inputRev": "v0.11.0",
       "inherited": false,
       "configFile": "lakefile.toml"
     },
@@ -31,10 +31,10 @@
       "type": "git",
       "subDir": null,
       "scope": "",
-      "rev": "92c83ab5b4ca7a977978f37e5811884244563023",
+      "rev": "84b7bd0e3e6668499f5a82a30d446a72a94877e9",
       "name": "HexPermGroup",
       "manifestFile": "lake-manifest.json",
-      "inputRev": "v0.10.0",
+      "inputRev": "v0.11.0",
       "inherited": false,
       "configFile": "lakefile.lean"
     }
